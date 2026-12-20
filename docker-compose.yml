@@ -1,0 +1,12 @@
+services:
+  project-demo:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATA_DIR: /data
+      MAX_UPLOAD_BYTES: 2147483648
+    volumes:
+      - project_demo_data:/data
+volumes:
+  project_demo_data:
